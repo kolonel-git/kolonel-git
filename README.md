@@ -1,6 +1,5 @@
 # Kanav Veer Singh
-
-[Your introduction: two or three sentences, in your own words.]
+Hey there, my name is Kanav. I am a 2nd-year software engineering student @ The University of Sydney. Here is some of the stuff I have worked on:
 
 ## Featured projects
 
@@ -21,4 +20,4 @@
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · [Email](mailto:YOUR-EMAIL)
+[LinkedIn](https://www.linkedin.com/in/kanav-veer-singh/) · [Email](mailto:skanavveer@gmail.com)
